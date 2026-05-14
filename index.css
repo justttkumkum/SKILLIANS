@@ -1,0 +1,83 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aliceblue;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    text-decoration: underline;
+    color: black;
+}
+.navbar{
+    background-color: #4eacff;
+    color: #f1f1f1f1;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 1.5% 5%;
+    position: relative;
+    align-items: center;
+}
+
+
+.nav-left h2{
+    margin-bottom: 1%;
+}
+
+
+.nav-right{
+    display: grid;
+    text-align: center;
+    align-items: center;
+    grid-auto-flow: column;
+    gap: 12px;
+
+
+}
+
+
+#hamburger-icon{
+    display: none;
+}
+.hamburger-checkbox{
+    display: none;
+}
+@media (max-width:768px) {
+    .navbar{
+  
+    grid-template-columns: 1fr auto;
+   }
+
+
+   .hamburger-icon{
+    display: block;
+    z-index: 1001;
+   }
+   .nav-right{
+    position: absolute;
+    grid-auto-flow: row;
+    top: 100%;
+    width: 100%;
+    background-color: #4eacff;
+    left: 0;
+    display: none;
+    grid-template-columns: 1fr;
+    text-align: left;
+    gap: 15px;
+    padding: 15px 10px;
+   }
+  .hamburger-checkbox:checked ~ .nav-right{
+    display: grid;
+  }
+
+
+
+}
